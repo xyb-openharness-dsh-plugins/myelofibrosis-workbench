@@ -1,0 +1,5 @@
+- insert:
+    - id: myelofibrosis-main
+      name: "@xyb-community/myelofibrosis-workbench"
+      config:
+        root: !!js dshHomePath('myelofibrosis')

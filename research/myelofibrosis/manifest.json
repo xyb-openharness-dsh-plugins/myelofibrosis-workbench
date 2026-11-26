@@ -1,0 +1,72 @@
+{
+  "topic": "primary myelofibrosis (PMF · JAK2/CALR/MPL / Ruxolitinib / Momelotinib)",
+  "year": "2026",
+  "snapshotDate": "2026-11-27",
+  "tool": "unified-trial-mcp @ /Users/qinxiaoqiang/Downloads/unified_search_trials/dist/src/cli/main.js",
+  "queries": [
+    {
+      "keyword": "primary myelofibrosis",
+      "note": "原发性骨髓纤维化英文标准名"
+    },
+    {
+      "keyword": "myelofibrosis OR ruxolitinib OR momelotinib",
+      "note": "PMF 与 JAK 抑制剂联合检索"
+    },
+    {
+      "keyword": "myelofibrosis ruxolitinib",
+      "note": "芦可替尼临床研究"
+    },
+    {
+      "keyword": "myelofibrosis momelotinib OR pacritinib",
+      "note": "贫血/低血小板新一代 JAK 抑制剂"
+    },
+    {
+      "keyword": "骨髓纤维化",
+      "note": "中文标准名"
+    }
+  ],
+  "perSourceLimit": 25,
+  "recordCount": 80,
+  "relevantCount": 52,
+  "dbCount": 80,
+  "sourceStatusRows": 35,
+  "channels": [
+    {
+      "sourceId": "chinadrugtrials",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "xyb_chinadrugtrials_archive",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "chictr_online",
+      "state": "FAILED"
+    },
+    {
+      "sourceId": "chictr_pancreatic_archive",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "ctv",
+      "state": "SUCCESS"
+    },
+    {
+      "sourceId": "ictrp",
+      "state": "NEEDS_SETUP"
+    }
+  ],
+  "honesty": {
+    "offlineCorpora": "仅记录真实 MCP 在线通道终态，FAILED/TIMEOUT 不计入已查过",
+    "statusWording": "登记 ≠ 有效 ≠ 安全 ≠ 可入组；状态一律\"登记状态，未核实\"",
+    "mergeRule": "仅同一登记号（NCT/ChiCTR/CDE 等）合并，其余并排保留来源"
+  },
+  "files": {
+    "trials-2026.jsonl": {
+      "sha256": "a257a9ed5fd58d001233fb468e8ab18bfaab08b8df33feaef9bfd9f150f5cbbe"
+    },
+    "myelofibrosis_trials_2026.sqlite": {
+      "sha256": "74aaf65f406db8e188ce36d4d01d40398f0180d97d25329282517e478444053e"
+    }
+  }
+}

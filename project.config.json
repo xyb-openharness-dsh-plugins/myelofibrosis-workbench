@@ -1,0 +1,18 @@
+{
+  "packageName": "@xyb-community/myelofibrosis-workbench",
+  "title": "小髓纤宝工作台 · 原发性骨髓纤维化",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/myelofibrosis-workbench",
+  "description": "原发性骨髓纤维化（PMF · JAK2/CALR/MPL）患者与照护者工作台：驱动与高危基因建档、脾脏与血象趋势、芦可替尼禁骤停红线与治疗泳道、输血移植评估随访",
+  "slug": "myelofibrosis",
+  "targetUsers": "原发性骨髓纤维化（PMF）患者及照护者",
+  "scenario": "驱动与ASXL1高危基因及MF分级建档、脾脏与PLT/Hb双轨监测、JAK抑制剂安全随访、临床研究线索核对",
+  "completion": "M0-M9 全周期可安装交付并跑通数据目录、临床研究、档案新建与 MinerU 解析闭环",
+  "coreFlow": [
+    "驱动高危基因与MF分级建档",
+    "脾脏血象与症状双轨监测",
+    "JAK抑制剂与移植评估随访",
+    "临床研究匹配与就诊提问清单"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.65
+}
